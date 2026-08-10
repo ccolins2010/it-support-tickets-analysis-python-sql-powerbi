@@ -50,10 +50,10 @@ it-support-tickets-analysis-python-sql-powerbi/
 │
 ├── data/
 │   ├── raw/          # données brutes locales non versionnées
-│   ├── processed/    # fichiers intermédiaires locaux non versionnés
 │   └── final/        # données nettoyées locales non versionnées
 │
 ├── docs/
+│
 ├── notebooks/
 │   ├── 01_data_cleaning_python.ipynb
 │   └── 02_exploratory_analysis_python.ipynb
@@ -63,6 +63,12 @@ it-support-tickets-analysis-python-sql-powerbi/
 │   └── it_support_tickets_analysis_dashboard.pdf
 │
 ├── screenshots/
+│   ├── 01_overview.png
+│   ├── 02_sla_escalations.png
+│   ├── 03_operational_analysis.png
+│   ├── 04_segments_products.png
+│   └── 05_data_quality_methodology.png
+│
 ├── sql/
 │   ├── 01_data_exploration.sql
 │   ├── 02_schema_adjustments.sql
@@ -182,6 +188,8 @@ KPI disponibles dans le sélecteur :
 - Average Resolution Time
 - Average Customer Satisfaction
 
+![Overview Dashboard](screenshots/01_overview.png)
+
 ---
 
 ### 2. SLA & Escalations
@@ -198,6 +206,8 @@ Elle contient :
 - Escalation Rate Trend
 
 Elle permet de suivre la stabilité des SLA dans le temps et d’identifier les variations du taux d’escalade.
+
+![SLA and Escalations Dashboard](screenshots/02_sla_escalations.png)
 
 ---
 
@@ -217,6 +227,8 @@ Elle contient :
 
 Elle permet de comparer la charge, les délais de réponse et les délais de résolution selon les niveaux de priorité.
 
+![Operational Analysis Dashboard](screenshots/03_operational_analysis.png)
+
 ---
 
 ### 4. Segments & Products
@@ -234,6 +246,8 @@ Elle contient :
 
 Elle permet de comprendre où se concentre la demande support.
 
+![Segments and Products Dashboard](screenshots/04_segments_products.png)
+
 ---
 
 ### 5. Data Quality & Methodology
@@ -248,6 +262,8 @@ Elle contient 4 blocs :
 - Reporting Assumptions
 
 Cette page permet d’expliquer la structure des données, le modèle Power BI, les mesures DAX principales et les hypothèses utilisées dans le rapport.
+
+![Data Quality and Methodology Dashboard](screenshots/05_data_quality_methodology.png)
 
 ---
 
